@@ -78,20 +78,24 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="1818" height="956" alt="image" src="https://github.com/user-attachments/assets/b3bedc7c-b983-4660-94ba-660dff21498b" />
+
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="1932" height="1154" alt="image" src="https://github.com/user-attachments/assets/0d46b4d7-6317-4bff-8ef0-33c797f6f826" />
+
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="1752" height="540" alt="image" src="https://github.com/user-attachments/assets/cc88ce34-46f7-4010-97b4-4307e02ab1f9" />
+
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="1750" height="963" alt="image" src="https://github.com/user-attachments/assets/0a53ed17-222d-4417-b37b-ddd02d4917fe" />
+
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Excelente! Gostei bastante do curso e do que aprendi, sempre usei IA para me auxiliar e melhorar minha performance no ambiente de trabalho, mas nunca para esse tipo de finalidade... entender, ao menos um pouco, como funciona por trás dos panos, com certeza abriu a minha mente.
